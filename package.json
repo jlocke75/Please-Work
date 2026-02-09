@@ -1,0 +1,9 @@
+{
+  "name": "milestones-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Milestones EOG Diagnostic Analyzer — Integrated Method",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
